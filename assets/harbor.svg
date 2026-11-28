@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 315" width="960" height="315" role="img" aria-labelledby="title description">
+  <title id="title">Umul Ilham Edwin</title>
+  <desc id="description">A maritime chart with a glowing teal route. Maritime and logistics, applied machine learning.</desc>
+  <defs>
+    <linearGradient id="sea" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0a1626"/>
+      <stop offset=".58" stop-color="#112d41"/>
+      <stop offset="1" stop-color="#0d504d"/>
+    </linearGradient>
+    <linearGradient id="wave" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0f5360"/>
+      <stop offset="1" stop-color="#259b87"/>
+    </linearGradient>
+    <linearGradient id="route" x1="598" y1="220" x2="845" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5fe1be"/>
+      <stop offset="1" stop-color="#ffd48b"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#a4d7d8" stroke-opacity=".105"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="315" rx="22"/></clipPath>
+    <clipPath id="typing"><rect class="typing" x="84" y="202" width="335" height="30"/></clipPath>
+  </defs>
+  <style>
+    .typing { animation: type 1.8s steps(31, end) both; }
+    .beacon { transform-origin: 845px 80px; animation: pulse 2s ease-out 2; }
+    @keyframes type { from { width: 0; } to { width: 335px; } }
+    @keyframes pulse { from { opacity: .8; transform: scale(.7); } to { opacity: .12; transform: scale(1.45); } }
+    @media (prefers-reduced-motion: reduce) { .typing, .beacon { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sea)" d="M0 0H960V315H0z"/>
+    <path fill="url(#grid)" d="M509 0H960V315H509z"/>
+    <g fill="none" stroke="#90d9ca" stroke-opacity=".16" stroke-width="1.2">
+      <path d="M543 298c70-10 133 8 193-11 37-12 37-41 62-60 39-29 100-21 114-60 15-45-12-83 48-122"/>
+      <path d="M617 315c38-10 85 5 142-12 42-13 40-44 65-60 39-24 88-15 108-59 18-39-7-72 28-107"/>
+      <path d="M763 315c45-14 45-36 71-50 43-23 90-18 111-58 10-20 5-38 15-58"/>
+      <path d="M635 0c-2 24-25 39-21 59 4 23 31 30 27 52-4 25-31 29-33 50-2 15 15 22 16 36"/>
+      <path d="M658 0c-4 32-28 39-23 57 6 22 32 27 26 53-5 24-26 34-29 50-2 13 11 20 14 27"/>
+    </g>
+    <g fill="none" stroke="#a9d9d8" stroke-opacity=".35" stroke-width="1.2">
+      <circle cx="886" cy="231" r="15"/>
+      <path d="M886 209v44m-22-22h44m-22-12-4 12 4 11 4-11z"/>
+    </g>
+    <path d="M598 220C644 220 654 159 697 158S748 184 773 150 802 87 845 80" fill="none" stroke="#5fe1be" stroke-opacity=".15" stroke-width="10"/>
+    <path d="M598 220C644 220 654 159 697 158S748 184 773 150 802 87 845 80" fill="none" stroke="url(#route)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+    <circle cx="598" cy="220" r="6" fill="#69e4c3"/>
+    <circle cx="697" cy="158" r="5" fill="#a3efd1" stroke="#143044" stroke-width="2"/>
+    <path d="M763 151l18-13-6 21-4-8z" fill="#f3fff9" stroke="#244747" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle class="beacon" cx="845" cy="80" r="15" fill="none" stroke="#ffd48b" stroke-opacity=".55"/>
+    <circle cx="845" cy="80" r="6" fill="#ffd48b"/>
+    <path d="M0 261C163 219 279 302 466 278c180-23 234-31 357-3 50 11 97 13 137 3v37H0z" fill="url(#wave)" fill-opacity=".58"/>
+    <path d="M0 287c174-30 304 31 471 9 173-24 245-28 360-10 43 7 93 12 129 8v21H0z" fill="#0b2638" fill-opacity=".76"/>
+    <g font-family="ui-monospace, Consolas, Liberation Mono, monospace">
+      <path d="M60 78h24" stroke="#77e8be" stroke-width="2" stroke-linecap="round"/>
+      <text x="96" y="84" fill="#a4e6dc" font-size="17" letter-spacing="3">MARITIME &amp; LOGISTICS</text>
+      <text x="60" y="224" fill="#8decce" font-size="21">&gt;</text>
+      <text x="84" y="224" fill="#d5f4ed" font-size="21" clip-path="url(#typing)">Applied machine learning</text>
+    </g>
+    <text x="57" y="171" fill="#f3fafb" font-family="Segoe UI, Liberation Sans, Arial, sans-serif" font-size="65" font-weight="700" letter-spacing="-1.8">Umul Ilham Edwin</text>
+  </g>
+</svg>
