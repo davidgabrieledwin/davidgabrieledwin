@@ -19,7 +19,7 @@ edwin = {
 | Project | What it does |
 | :--- | :--- |
 | [**Shipment Risk Triage**](https://github.com/davidgabrieledwin/shipment-risk-triage) | Ranks in-transit shipments for human review and suggests dispatch follow-ups. |
-| [**Daily Order Forecast**](https://github.com/davidgabrieledwin/daily-order-forecast) | Forecasts next-day order volume and tests a Ridge model against last week’s same-day count. |
+| [**Daily Order Forecast**](https://github.com/davidgabrieledwin/daily-order-forecast) | Forecasts next-day order volume and compares Ridge regression with the order count from the same weekday last week. |
 | [**Manifesto Outreach Hub**](https://github.com/davidgabrieledwin/manifesto-outreach-hub) | A contact and follow-up tracker for a Malaysian policy project, built with Supabase. |
 
 ## 🛠️ Tools I build with
@@ -32,4 +32,8 @@ edwin = {
   <img src="https://img.shields.io/badge/Supabase-224B60?style=flat-square&amp;logo=supabase&amp;logoColor=65DFB5" alt="Supabase" />
 </p>
 
-Want to compare notes on logistics or forecasting? Open a conversation in one of the project repositories above.
+## 🤝 Connect
+
+Want to compare notes on logistics or forecasting?
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/umul-ilham/)
